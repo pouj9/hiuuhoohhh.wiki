@@ -1,0 +1,15 @@
+Welcome to the hiuuhoohhh wiki!
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>菜鸟教程</title>
+</head>
+
+<body>
+    <p>这是一个段落</p>
+
+</body>
+
+</html>
